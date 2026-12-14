@@ -1,5 +1,20 @@
 # StockFlow — Gerenciador de Produtos com PHP
 
+[![PHP Quality](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-/actions/workflows/php-quality.yml/badge.svg)](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-/actions/workflows/php-quality.yml)
+
+> **Portfólio | PHP · MySQL · JavaScript · Docker**
+
+## Tour técnico rápido
+
+| Para avaliar | Onde começar |
+|---|---|
+| Interface | [public/index.php](public/index.php) |
+| Persistência | [ProductRepository](src/ProductRepository.php) |
+| Validação de entrada | [ProductValidator](src/ProductValidator.php) |
+| Ambiente local | [compose.yml](compose.yml) |
+
+**Experimente localmente:** cadastre um produto, pesquise pelo nome, altere a quantidade para zero e verifique o indicador de estoque; depois edite e exclua o registro. Tente um preço inválido para observar a validação.
+
 Aplicação web para cadastro e controle simples de produtos, desenvolvida com **PHP, MySQL, HTML, CSS e JavaScript**. O sistema implementa um CRUD completo e pode ser executado localmente com Docker Compose.
 
 O projeto nasceu como trabalho acadêmico no curso de **Análise e Desenvolvimento de Sistemas do IFRS Erechim** e foi posteriormente refatorado para melhorar organização, segurança e facilidade de execução.
@@ -117,6 +132,13 @@ O workflow do GitHub Actions executa essa verificação, valida o arquivo do Doc
 ## Contexto acadêmico
 
 O objetivo da primeira versão era praticar a integração entre front-end, PHP e banco de dados. A refatoração mantém essa proposta simples, mas mostra a evolução do projeto em estrutura, tratamento de erros, segurança e documentação.
+
+## Limitações e próximos passos
+
+- Aplicação de demonstração local, sem autenticação ou controle de acesso por usuário.
+- O CI valida sintaxe PHP, configuração do Compose e build da imagem; não equivale a testes funcionais de todas as operações CRUD.
+- Próximas melhorias: testes de validação e persistência, autenticação e capturas reais da interface.
+
 
 ## Autor
 
