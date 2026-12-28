@@ -1,5 +1,7 @@
 # StockFlow — Gerenciador de Produtos com PHP
 
+![StockFlow: Gerenciamento de produtos e estoque; diagrama ilustrativo do fluxo](docs/cover.svg)
+
 [![PHP Quality](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-/actions/workflows/php-quality.yml/badge.svg)](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-/actions/workflows/php-quality.yml)
 
 > **Portfólio | PHP · MySQL · JavaScript · Docker**
