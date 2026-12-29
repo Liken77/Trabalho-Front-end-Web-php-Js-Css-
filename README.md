@@ -82,6 +82,8 @@ A versão original foi preservada no histórico do Git. A estrutura atual inclui
 
 ## Executando com Docker
 
+> Ambiente de demonstração local: a aplicação e o banco são publicados apenas em `127.0.0.1`. A aplicação não possui autenticação; não a exponha à internet. As configurações de exemplo não são credenciais para produção.
+
 Clone o repositório e entre na pasta do projeto:
 
 ```bash
